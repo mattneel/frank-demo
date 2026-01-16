@@ -1,0 +1,12 @@
+{
+  "name": "frank-demo",
+  "version": "0.1.0",
+  "description": "A demonstration of blueprint-driven development with Frank",
+  "type": "module",
+  "scripts": {
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
